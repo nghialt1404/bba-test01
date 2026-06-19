@@ -8,12 +8,12 @@ function createCharcters() {
     let levelx2 = level.map(newlevel => newlevel * 2);
     let healthx3 = health.map(newhealth => newhealth * 3);
 
-    console.log(nameUpper);
-    console.log(levelx2);
-    console.log(healthx3);
+    console.log(`Tên nhân vật : ${nameUpper}`);
+    console.log(`Level nhân vật : ${levelx2}`);
+    console.log(`Health nhân vật : ${healthx3}`);
 
-    let possibleWiners = health.filter(health => health > 1000);
-    console.log(possibleWiners);
+    let possibleWinners = health.filter(health => health > 1000);
+    console.log(`Nhân vật có Health > 1000 : ${possibleWinners}`);
 }
 createCharcters();
 
