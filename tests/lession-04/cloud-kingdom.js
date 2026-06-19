@@ -11,4 +11,4 @@ if (powerUp === "mushroom") {
     effect = "Mario is normal"
 } else { effect ="Unknown power-up" }
 
-console.log(effect);
+console.log(`Hiệu ứng của nhân vật : ${effect}`);
