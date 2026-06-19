@@ -4,8 +4,11 @@ function createCharcters() {
     let level = [1, 2, 3, 4, 5, 6];
     let health = [1150, 350, 250, 1200, 1000, 400];
 
+    let nameUpper = name.map(name => name.toUpperCase());
     let levelx2 = level.map(newlevel => newlevel * 2);
     let healthx3 = health.map(newhealth => newhealth * 3);
+
+    console.log(nameUpper);
     console.log(levelx2);
     console.log(healthx3);
 
